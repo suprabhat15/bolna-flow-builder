@@ -1,0 +1,36 @@
+[
+  {
+    "id": "869eac8f-7689-4575-a3da-404d260311fe",
+    "description": "node 1",
+    "edges": [
+      {
+        "to_node_id": "cc6fa56a-894f-4e0e-b384-4c1c56d53067",
+        "condition": "node 1-2"
+      },
+      {
+        "to_node_id": "6438cffd-1c70-4ffd-a61d-7e87af721624",
+        "condition": "node 1-3"
+      }
+    ]
+  },
+  {
+    "id": "cc6fa56a-894f-4e0e-b384-4c1c56d53067",
+    "description": "node 2",
+    "edges": [
+      {
+        "to_node_id": "3364031a-5443-4f68-ba4c-1b07c7a96fa4",
+        "condition": "New Condition"
+      }
+    ]
+  },
+  {
+    "id": "6438cffd-1c70-4ffd-a61d-7e87af721624",
+    "description": "node 3",
+    "edges": []
+  },
+  {
+    "id": "3364031a-5443-4f68-ba4c-1b07c7a96fa4",
+    "description": "node 4",
+    "edges": []
+  }
+]
