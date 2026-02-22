@@ -1,5 +1,19 @@
 # Visual Flow Builder
 
+### App Preview
+
+![First Node](./public/screenshots/first-node.png)
+*Drag-and-drop node creation with automatic "Start" node identification.*
+
+![Edge](./public/screenshots/edge.png)
+*Define conditional logic by connecting nodes with edges.*
+
+![Live JSON](./public/screenshots/live-json.png)
+*Real-time JSON schema generation and export.*
+
+![Error](./public/screenshots/error.png)
+*Built-in validation for unreachable nodes and missing fields.*
+
 ### Project Overview
 A lightweight, single-page visual tool for constructing logic flows and state machines. Built with React and TypeScript, it allows users to design complex sequences of steps (nodes) and conditional transitions (edges) through an intuitive drag-and-drop interface.
 
